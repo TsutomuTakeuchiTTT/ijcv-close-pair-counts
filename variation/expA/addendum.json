@@ -1,0 +1,10 @@
+{
+  "main_plan": "2da83425542920d6c7b3d35de816c8a520eed52f282416cfaa761cef8fde9956",
+  "fine_script": "ace729a892367c758dd0f12fdeb2b91a6626a463762e448da826602d3612c4a8",
+  "rho": [
+    0.95,
+    0.9
+  ],
+  "purpose": "Secondary. Decided during the primary computation before reading any 2202 fit outcomes. The theoretical RMS within-field width spread for the first nonzero main setting is 1.44 percent of nominal, larger than the 1.016 percent per-stamp RMSE of the local refined control in B. Add two settings below that reference without changing the four main contrasts.",
+  "estimands": "Same 256 trials, six laws and innovations as primary. Compare shared minus refined and difference from rho=1. Pointwise intervals. Also provide simultaneous Bonferroni intervals covering all 11 contrasts as a sensitivity analysis. No numerical threshold fit."
+}

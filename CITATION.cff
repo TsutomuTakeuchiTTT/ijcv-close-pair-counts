@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite this software and the accompanying article when using this analysis."
+title: "Selection-Conditioned Image Inference for Source Confusion: A Marked-Process Framework for Close-Pair Counts"
+type: software
+authors:
+  - family-names: Takeuchi
+    given-names: Tsutomu T.
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/TsutomuTakeuchiTTT/ijcv-close-pair-counts"
+keywords:
+  - source confusion
+  - point processes
+  - image formation
+  - computer vision
+  - uncertainty quantification

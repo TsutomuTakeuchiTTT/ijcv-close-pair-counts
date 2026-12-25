@@ -1,0 +1,7 @@
+{
+  "rho": 0.99,
+  "main_plan": "2da83425542920d6c7b3d35de816c8a520eed52f282416cfaa761cef8fde9956",
+  "fine_plan": "7500229e0c55127fe7683231bd5853f678fa1cc83a508269d617a15133429191",
+  "script": "9589bb0787cd76a699ddccc9c07c8ab50b272de3acc594fcd315fd7b8fb3d169",
+  "purpose": "Exploratory small-variation check. Added after inspecting interim results for the main levels (first 192 trials), before running the supplementary fits. Retain the original two grids and all contrasts. The within-field RMS at rho=0.99 is 0.293 percent, close to the 0.267 and 0.276 percent RMSE for the refined estimate of the field mean in v08 (2102 and 2103). The underlying quantities are different. This is a scale for a stress test, not a decision rule. Use all 256 matched trials. No additional settings will be selected. Show nominal intervals and include all 13 contrasts in a supplementary Bonferroni sensitivity check. No threshold interpolation or estimator selection."
+}

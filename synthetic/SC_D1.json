@@ -1,0 +1,167 @@
+{
+  "version": "SC-D1",
+  "status": "design locked, confirmatory data not generated",
+  "source": "C3 p75 tree from Pilot 34 via C3 prepare.py",
+  "seed": 261214311001,
+  "phases": {
+    "2101": 1024,
+    "2102": 1024,
+    "2103": 512
+  },
+  "roles": [
+    "calibration",
+    "primary evaluation",
+    "held-out replication"
+  ],
+  "settings": [
+    0.5,
+    1024
+  ],
+  "training_phase": 401,
+  "laws": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      4,
+      0
+    ],
+    [
+      0,
+      4,
+      1
+    ],
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      4,
+      0
+    ],
+    [
+      1,
+      4,
+      1
+    ]
+  ],
+  "density": [
+    0.04,
+    0.08
+  ],
+  "channels": [
+    "gaussian_local",
+    "gaussian_refined",
+    "gaussian_shared",
+    "hybrid_local",
+    "hybrid_refined",
+    "hybrid_shared"
+  ],
+  "fit_config": {
+    "radius": 3.0,
+    "nmax": 8,
+    "gaussian_starts": 4,
+    "hybrid_starts": 4,
+    "gaussian_steps": 36,
+    "hybrid_steps": 36,
+    "shared_refit_steps": 24,
+    "shared_backtracks": 4,
+    "shared_max_eta_step": 0.03,
+    "shared_eta_tolerance": 2e-05,
+    "shared_outer": 16
+  },
+  "local_eta": 75,
+  "shared_eta": 1200,
+  "stamps": 16,
+  "pixels": [
+    13,
+    13
+  ],
+  "primary_threshold": 0.45,
+  "thresholds": [
+    0.44,
+    0.45,
+    0.46
+  ],
+  "primary": "MAE(hybrid_shared) minus MAE(hybrid_refined) at 0.45; equal-weight mean of paired trial contrasts",
+  "interval": "two-sided Student t 95%, trial clusters, primary and replication separate",
+  "direction": "negative",
+  "calibration": {
+    "constructions": [
+      "gaussian_local_direct",
+      "gaussian_refined_direct",
+      "gaussian_shared_direct",
+      "hybrid_local_direct",
+      "hybrid_refined_direct",
+      "hybrid_shared_direct",
+      "gaussian_local_joint",
+      "gaussian_refined_joint",
+      "gaussian_shared_joint",
+      "hybrid_local_joint",
+      "hybrid_refined_joint",
+      "hybrid_shared_joint",
+      "constant8_abs"
+    ],
+    "rank": 998,
+    "n": 1024,
+    "gamma": 0.95,
+    "failure_one": 5.580397392606084e-05,
+    "confidence_family": 0.9992745483389612,
+    "aggregation": "maximum over six law-specific ranks per construction"
+  },
+  "auxiliary": [
+    "hybrid_shared_abs",
+    "MLP36_extended_abs",
+    "DeepSets_abs"
+  ],
+  "frozen_inputs": {
+    "controls34.py": "ee24e0230b6c404f6e9a18d8a67263960fc8fb056c0a86727004a0e8e0941bfc",
+    "design34.json": "e653f384e9bb4c8735c14f2c89d9db7ab0bd05cf60e0914351f9b0fcea587111",
+    "reference33/Makefile": "4652b50130c154da4db01d255247b491bd5661a05278bbbc42ae78d14051bbb6",
+    "reference33/README33.md": "f2b49997122bc97a7b188a52e9189afce465eb69150a66c96acab479de0db6d9",
+    "reference33/background33.py": "646c8a4af01d64f830a9ece6bddb30646ff362388e679d8260bd1ec7fbf39f7d",
+    "reference33/design33.json": "c93fcfcf7e391790debf191b6c3f9c782de5fa82958b246f76c12904f88d731b",
+    "reference33/design33.md": "d20b8db15bde9d6b347a4ef7bdbb24321d01f34fee4444ec2f6aaca6260a750b",
+    "reference33/field33.py": "2d26c7b5802a9a26a309dec472c84cb74bd5503ae3b1dd8c945f5b9a90eae92a",
+    "reference33/gls33.cpp": "81249ff881a8f7f8128f80634c59eb2e83aa6a3f56df3cf1556cb65950480c46",
+    "reference33/gls33.py": "4c7286c41c92f6b7528c9770d2afa55ad2da580002becdf0e02dd9246e760a09",
+    "reference33/hybrid33.cpp": "133d787ebecd15c3a31cb0fa97d8d26a35eaf4ea17f523e87a6a2a14d7edb9ec",
+    "reference33/hybrid33.py": "649552672453c12f5fabc671484824a90245fb2523a6c6692d9b80b714ed36a3",
+    "reference33/planning/numerical33_independent_review.json": "cca6c1a1125fbcb24ae7f1d59e35ec4aeee543560395b5f72abda216ef06bff5",
+    "reference33/predict33.py": "e83dd5f43f2b5aac2ee7f287caa65394f698890175e80c6b7061f7a338d320ee",
+    "reference33/reference32/Makefile": "edde55fb85861628edb639996c710c183edcd462563a4e2dce4b8c86433f8d22",
+    "reference33/reference32/background32.py": "239e94fde03060e4fdca5f239e0134871a5cfeaa7eafbe3ffd1ea309585fc7cb",
+    "reference33/reference32/background32_renderer.cpp": "e25deb2f33ea56f61a7b930bf05137915bcbb6288bea121d7c0e09c3c55a3015",
+    "reference33/reference32/gls32.cpp": "7a79c5043d7fa58cee5dfd29b4f32b166907f15fd8b06669c639e83f47a7aef0",
+    "reference33/reference32/gls32.py": "338b0834cd2a08afbb922e1f4d58ccf3e62eb197e27dd547dbd574f9d5ad7f59",
+    "reference33/reference32/neighbor32.cpp": "1815372ec6a898b572ce107665fa048a24acca206678a8595b7a5f62a344b0dd",
+    "reference33/reference32/neighbor32.py": "3ca9433feccc5fcfa3ea322f62c49862563803e830e14b71f489630119b82b9d",
+    "reference33/reference32/reference31/Makefile": "8abfc924aa1f1d227d39dded9901ffd234eba28fb46704faa7ed29cd71b9b1a4",
+    "reference33/reference32/reference31/fit31.hpp": "b772ba86685458c539bd3e490ce25bf13056c193dc48cb1f2500bd16cf5c9f01",
+    "reference33/reference32/reference31/image31.cpp": "3f7c967131dbe29928bde9e22baec9397bc4cf4299a23ba6b4656f52419496d9",
+    "reference33/reference32/reference31/prepare_fit31.py": "461bfe619068101e20990223ad96fc1558b877a3c3b28043a1384870fbb44543",
+    "reference33/reference32/reference31/process31.py": "28954c7209e9e0b639fc5140391a47c9bd0dc0e4bc23e9a0bda811177b744060",
+    "reference33/reference32/reference31/reference/base29.py": "265cf13b0ec57126e81f61ecc16e0948dd8ae7cb8a1a32c4c50d7c50ea70b286",
+    "reference33/reference32/reference31/reference/image27.cpp": "71773f5522135d6440375a119ffa27b41f58839864505f0143f2ccfbbf3b497c",
+    "reference33/reference32/reference31/reference/predict30.py": "76870e3f3e2cccc9e479465e00d8da0d51126cb33a3747a8be353d51d3f988a8",
+    "reference33/reference32/reference31/reference/simulate27.py": "703adf566080caec1db695361854a1b8403d21f649ca5da886157ada474a5aa4",
+    "reference33/reference32/reference31/safe31.hpp": "f988892b44606cc7ebe38088ac3f1ea2c46757e1e982a64eadfee9e30696431e",
+    "reference33/reference32/reference31/summarize31.py": "242ced5ee53655bd8b3bf7218b93cccadfe4211151646fa1cffc97fecb2421df",
+    "reference33/reference32/reference31/survey31.py": "c09d58c57df1ba3a0789027db88f6ec9d13c43fa2a435d358b65c83c9d05b68b",
+    "reference33/study/background33_phase401.json": "adbe89f6161163b08a7b712b1caedf51fac63e97d03704dc7050b4c9301ec6ba",
+    "reference33/study/background33_phase401.npz": "85806e16ecdfc9760ec0c0c013883d183b77d2678c039c2f8505b1f810fdc02b",
+    "reference33/study/calibration33.json": "3d7e96f979236d36d592ed7544cfdeb42f4a66f59e6a6e7a2c5da4d0b42c605b",
+    "reference33/study/evaluation33_phase502.csv": "adf9129e95e49589c580bd1d3cdb9194badae9414bc1e6fd30466dd738701d9a",
+    "reference33/study/evaluation33_phase503.csv": "62fc1026dc3f0619b1374fca5a4cee5bc09e2d06a135587155c4cfe1e08c19b3",
+    "reference33/study/summary33.csv": "6cf13f82b8b9d2909535df71b4babb5b120b2397a161144a69144027fb6d0bb3",
+    "reference33/summarize33.py": "485d96db28c0e96a30fe6103cede4058f70d023967f4e09f33fc077eb7f0b83e",
+    "reference33/survey33.py": "3278596dea52fead0259e63a9d60563f9d1f222dc1c5cf75596d9f7ff39b8009",
+    "reference33/theory/theory33.tex": "82d7764b2bac33f7def303f3a1980905ad5a147cdb425aa6f73888c71aac61e5",
+    "survey34.py": "68152f60146e08314aaaff2db9c46ac2b78a983aa6b4cadaf7a635ba5ac84962"
+  }
+}

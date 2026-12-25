@@ -1,0 +1,37 @@
+{
+  "experiment": "IJCV v08, Experiment B, 2201, fixed before drawing new evaluation fields",
+  "purpose": "Incremental role of the far-light moments with the explicit near model and geometric constraints held in place.",
+  "phase": 2201,
+  "trials": 256,
+  "trial_ids": "0 through 255, no replacements or exclusions",
+  "seed": 261214311001,
+  "training": "phase 401, 512 accepted fields per law. Selected minus the targets versus four uniform centers per quadrant in each of the same catalogs, no exclusions at random centers. Apply identical detector radius >=3 to non-target or random light and retain full PSF footprints. Equal-law pooled moments, including between-law variation. Always evaluate on selected pairs.",
+  "methods": [
+    "random_refined",
+    "random_shared",
+    "selected_refined",
+    "selected_shared"
+  ],
+  "matched": "SC-D1 settings, including initial search, refit caps and penalties. Within each background the shared run schedules the same number of refits for its local control. The actual choices and schedule may change across backgrounds.",
+  "target": "K = number with delta < 0.45 among 16 associated pairs, plug-in counts, absolute field error",
+  "primary": "selected_shared minus random_shared, negative favors selected",
+  "secondary": [
+    "selected_refined minus random_refined",
+    "selected_shared minus selected_refined",
+    "random_shared minus random_refined",
+    "(selected_shared minus selected_refined) minus (random_shared minus random_refined)",
+    "selected_shared minus random_refined"
+  ],
+  "inference": "Mean paired difference across six equally weighted laws within each trial, then across independent trials, two-sided 95 percent Student intervals. One primary contrast. Secondary contrasts and per-law results descriptive. Check with 20000 trial-level bootstrap resamples, seed 2201256. Training moments fixed. No equivalence test.",
+  "diagnostics": "exact count, signed bias, pair decisions, cancellation, separation and PSF errors, budgets, status. This experiment targets point estimation. No new coverage claim.",
+  "plots": "Full first field, trial 0 with density 0.08 coupled Cox. For each of two switches (random to selected at shared PSF, refined to shared at selected background), take the first improvement and first deterioration in absolute count error, ordered by trial then SC-D1 law. In each field show the first changed decision that moved in the indicated direction. If multiple directions matter, use truth to choose correction for improvements or new error for deterioration. Report frequencies alongside. No cherry-picking.",
+  "dependencies": {
+    "SC_D1.json": "b7f9106cd5b5e78f09d5efdfac7910ad2586a7bbee6f03179a5263c527f82887",
+    "run_ijcv.py": "8bf8d93a2ac8d3f52ed02d4b21020eaa9df2006055ef6055d2bab2500d32ab2a",
+    "expB/training.py": "88c776dc9aecb656039e162f7b70c0fe97bd05f5f819325c047ac30591734265",
+    "expB/run.py": "f868d6d97c9c6c11071d4653b43e22115a38741c940a75fb88b31beaea8e808f",
+    "expB/build_fast.py": "f61a9c3147046cff48c211ba5c564e51e85f5189ce7bb990fe0159f84429db4b",
+    "expB/random.npz": "02b6c02b8f0cbbad390c086598ca9f9507fdb632bea37deb8cbfb6d0ed0c6912",
+    "expB/selected.npz": "074eabde3a8220c9cf436e4e8c9dc393e4f861eeb35bed7cfca16fb5d4f44c81"
+  }
+}

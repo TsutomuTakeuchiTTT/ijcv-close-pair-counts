@@ -1,0 +1,8 @@
+*.py text eol=lf
+*.hpp text eol=lf
+*.cpp text eol=lf
+*.json text eol=lf
+*.csv -text
+Makefile text eol=lf
+*.npz binary
+*.npy binary

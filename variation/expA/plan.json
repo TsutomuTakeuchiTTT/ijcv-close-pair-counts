@@ -1,0 +1,35 @@
+{
+  "id": 2202,
+  "version": "IJCV v08, Experiment A. Locked before the first new field.",
+  "date_JST": "2026-12-25",
+  "seed": 261214311001,
+  "trials": 256,
+  "trial_ids": "0 through 255, independent of 2101, 2102, 2103 and 2201. No replacement or exclusion.",
+  "rho": [
+    1,
+    0.75,
+    0.5,
+    0
+  ],
+  "innovation_key": 220201,
+  "design": "Six SC-D1 laws per trial, 16 stamps per field. Same catalog, marks, pairs, offsets and noise across four settings. z from SC-D1 and 16 independent normals zi keyed by [seed+innovation_key, phase, trial] shared across laws. eta_i=0.05*(2*Phi(sqrt(rho)*z+sqrt(1-rho)*zi)-1). Re-render all sources with each stamp width.",
+  "methods": [
+    "local",
+    "refined",
+    "shared",
+    "known"
+  ],
+  "fitting": "Hybrid with selected moments from 401, standard frozen SC-D1, w=0.5, E=1024. Local is the initial local fit (no warm calls), refined matches scheduled shared refits per field. Diagnostic known is the same cold fit as local, starting and remaining at the true width for each stamp, up to four angular starts and 36 steps per candidate.",
+  "estimands": "Delta(rho) = count MAE(shared) minus count MAE(refined) at 0.45 in pairs/field. Also report Delta(rho)-Delta(1). No adaptive switching. Report every setting.",
+  "intervals": "Equal-weight law average per trial, paired across methods and rhos. Two-sided 95% Student intervals on independent trial summaries. Also Bonferroni family of 7 and trial percentile bootstrap B=20000 seed=2202256. No interpolation of empirical crossover.",
+  "secondary": "Exact count, bias, pair errors, separation MAE and eta RMSE. Direct and joint empirical coverage and set sizes with exact frozen 2101 margins for local, refined, shared. No recalibration. Distributions for rho below 1 are outside the calibration design. Descriptive breakdowns by law. All finite results.",
+  "examples": "Trial 0, high-density coupled Cox, all 16 stamps. Visualize the same field across PSF settings.",
+  "hashes": {
+    "SC_D1.json": "b7f9106cd5b5e78f09d5efdfac7910ad2586a7bbee6f03179a5263c527f82887",
+    "expA/run.py": "3362d79641438f96610bf32358dd94b14a13b65c1b5235de7be01c2dd6366813",
+    "expA/build_fast.py": "f61a9c3147046cff48c211ba5c564e51e85f5189ce7bb990fe0159f84429db4b",
+    "expA/compile_native.sh": "f70a33d462c54f97c41166d54ae305f3c9240f01eecee2cb39eaf71e5d27ce22",
+    "expA/selected.npz": "074eabde3a8220c9cf436e4e8c9dc393e4f861eeb35bed7cfca16fb5d4f44c81",
+    "expA/IJCV_2101_margins.json": "c5b649c5d792265af019200fbc2a76b7ca2f4ceb1af6854234ac8ccd83c7d4ee"
+  }
+}

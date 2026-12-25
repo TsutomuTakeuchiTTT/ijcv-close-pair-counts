@@ -1,0 +1,13 @@
+*.so
+*.pyc
+*.o
+*.fits
+__pycache__/
+.venv/
+**/study/
+/build/
+/results/
+/work/
+/population/figures/
+/synthetic/artifacts/
+.DS_Store

@@ -1,0 +1,32 @@
+{
+  "version": "C4-1",
+  "D1": "SC-D1",
+  "MLP36_extended_abs": "mlp36036.npz",
+  "DeepSets_abs": "sets36036.npz",
+  "development_only": [
+    "zero",
+    "other seeds",
+    "Pilot36 epoch40",
+    "Pilot34 historical Hybrid"
+  ],
+  "selection": "phase 801, 103 validation trial IDs per law, minimum D4 pair BCE, earliest tie; no test selection",
+  "inference": "float64, fieldwise same D4 element applied to all 16 stamps, probabilities averaged over 8 passes; floor(sum + .5)",
+  "score": "absolute integer count error",
+  "sha256": {
+    "inference.py": "54f2521aaaed3bb7073f2d5bd7873bcbc24e336c6a64332e9e1d1572a57d3668",
+    "sets.py": "f97cfd5c25df410f507905761648ec0e20c2eff8755a5cdf95f96c592dfc92ea",
+    "train.py": "af9af446328b03903d5f58e64f7b0b21a8fd084ce5ef5a0361d715b6d23866f8",
+    "validation_trial_ids36.npy": "7b376046df08d9e10511ae4615df08a723365d7e63fc165e750bc9bbe4d325f8",
+    "model36.npz": "8eb99b4f8a6caed16f153b7b6eaf7c7bb07917f4f841600e75f73d17c6a82159",
+    "selection.csv": "596b2c72b390ec28cda10215f29acadb0fae09f4a14c4e377ff954f8d9fc1f0c",
+    "mlp36036.npz": "d6233d98fec00a90e2e6758cc8fb57257dac5c125e458210a4404f8cc4b159bf",
+    "mlp36037.npz": "cbdf4d55afcc45839a719af30f71dbd851d38d6aa6483df898d373ca317bd8dd",
+    "mlp36038.npz": "111df9a2ec8bdcb1148c2583c8cd33eebece29ce51969c58eeba4c47fa77f8fa",
+    "sets36036.npz": "068d554e1648a2b068ae5131f50df432c365b41ce1dc029f38504c06d7772dd9",
+    "sets36037.npz": "cdf2875bd70ddcf99756009c3e4c9f0194a1d6c868627836f3b9c33b9d1d0b27",
+    "sets36038.npz": "51bfb54dd6305f23687e26a4da887f7fe270fd38f6de1e1423c629ee9761c284",
+    "zero36036.npz": "cb10206c9ec88ba914da3da4fc8b7de820fb2b0d9ca6c48d67f8aa6301390a9a",
+    "zero36037.npz": "d7980fe759b0b3fe8650e24b3c31aaeacee5eeaf496f75b33e46d84abe4ed7b8",
+    "zero36038.npz": "66cec14a1144db6004272404e938c84ae6ddb3e87e5401e911fd3416a0c91933"
+  }
+}
